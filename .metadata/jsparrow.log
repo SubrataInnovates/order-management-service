@@ -1,1 +1,8 @@
 2026-12-29 14:28:37 [Worker-0: Executing the early startup extensions] INFO  eu.jsparrow.ui.a - Starting jSparrow
+2026-12-30 00:00:51 [Framework stop - Equinox Container: 8f7454f5-b2c2-4fa5-96f1-b186ae8c73f8] INFO  eu.jsparrow.ui.a - Stopping jSparrow
+2026-12-30 12:10:14 [Worker-10: Executing the early startup extensions] INFO  eu.jsparrow.ui.a - Starting jSparrow
+2026-12-30 12:30:48 [Framework stop - Equinox Container: 0115dccf-fba5-4a99-9acd-97410c87ef98] INFO  eu.jsparrow.ui.a - Stopping jSparrow
+2026-12-30 12:31:14 [Worker-9: Executing the early startup extensions] INFO  eu.jsparrow.ui.a - Starting jSparrow
+2026-12-30 12:31:47 [Framework stop - Equinox Container: 88573234-c208-4c72-a14b-bb000364217e] INFO  eu.jsparrow.ui.a - Stopping jSparrow
+2026-12-30 12:34:28 [Worker-5: Executing the early startup extensions] INFO  eu.jsparrow.ui.a - Starting jSparrow
+2026-12-30 16:05:19 [Framework stop - Equinox Container: 9bd2167b-6616-4b4e-8af0-0d350941b596] INFO  eu.jsparrow.ui.a - Stopping jSparrow
