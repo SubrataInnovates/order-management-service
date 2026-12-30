@@ -1,5 +1,5 @@
-2026/12/30-15:34:06.618 3d44 Recovering log #96
-2026/12/30-15:34:06.618 3d44 Level-0 table #98: started
-2026/12/30-15:34:06.618 3d44 Level-0 table #98: 0 bytes OK
-2026/12/30-15:34:06.627 3d44 Delete type=0 #96
-2026/12/30-15:34:06.627 3d44 Delete type=3 #94
+2026/12/30-19:21:16.961 31dc Recovering log #105
+2026/12/30-19:21:16.962 31dc Level-0 table #107: started
+2026/12/30-19:21:16.962 31dc Level-0 table #107: 0 bytes OK
+2026/12/30-19:21:16.969 31dc Delete type=0 #105
+2026/12/30-19:21:16.969 31dc Delete type=3 #103
