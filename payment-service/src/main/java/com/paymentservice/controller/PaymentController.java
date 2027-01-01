@@ -6,9 +6,9 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import com.paymentservice.PaymentService;
 import com.paymentservice.dto.PaymentRequest;
 import com.paymentservice.dto.PaymentResponse;
+import com.paymentservice.service.PaymentService;
 
 import java.util.List;
 
